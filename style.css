@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f0f8ff;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+.form-container, .list-container {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color:lightblue(255, 255, 255, 0.384);
+  border-radius: 10px;
+  box-shadow: 0 0 10px \
+  black(0,0,0,0.1);
+}
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: teal;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
